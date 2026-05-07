@@ -2,6 +2,8 @@
 
 void* assembledbuff_main;void callexecheap(void* heap) {void (*heap_f)(void) = heap;heap_f();return;}void geterror_asrepl(void) {printf("changing the signal may lead to memory leaks: avoiding\n");return;}static void getin(char* inputbuff) {fgets(inputbuff, inputbuff_size, stdin); if (inputbuff[strlen(inputbuff) - 1] == '\n') {inputbuff[strlen(inputbuff) - 1] = 0;}}
 int main() {
+  printf(START_MESSAGE); 
+  
   int retf = -0x8000;
   char extrainfo[100] = "buffer has not have return added nor has been assembled into"; 
   char* help = h_help;  char itemtoassembl_main[itemtoassm_size];

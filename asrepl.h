@@ -44,6 +44,7 @@ typedef struct hashmap {
 
 extern testhshmap dmap[dmap_size+1];
 int removeline(char* item);
+#define START_MESSAGE "For help: type help and return\n"
 #define assemble_on 1 
 #define h_help "cmds (not as): \n exit: exit out of the program\n scrpl: get rid of line\n help: reprint this\n putb: print out the current buffer\n scrap: reset the buff\n run: exec the buff\n intel: switch to intel syntax\n att: switch back to att syntax\n resolve: use the resolve syms function on the buffer, for debugging purposes\n to declare data\n  d: <varname>[<size>] = <item: string or int>\n  MAKE SURE TO INCLUDE THE SIZE IN BYTES\n  Assembly is a typeless language, the size is bytes and not anything else\n  You can call libc and libm functions, and they will be resolved\n"
 #define prot_size prot_const
